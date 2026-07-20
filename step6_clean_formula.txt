@@ -1,0 +1,7 @@
+
+## CR-Score Formula
+CR-Score = sum(coef_i * expr_i) for 4 genes
+  -0.103715 * KRT75
+  -0.019887 * KRT17
+  -0.004302 * FABP5
+  -0.026140 * UCHL1
